@@ -1,6 +1,8 @@
 # marine-propeller-simulation
 Simulated a marine propeller operating in water using two CFD solvers: OpenFOAM (MRF approach) and STAR-CCM+ (Rigid Body Motion)..
 
+**Follow-up:** the same propeller meshed with Tessera and compared with the thrust and torque below: [tessera-Propeller-Validation](https://github.com/Ultravis66/tessera-Propeller-Validation).
+
 -Free stream conditions: 2 m/s inlet
 
 -Spin rate of the Propeller: 42 rad/s
